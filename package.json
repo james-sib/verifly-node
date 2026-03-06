@@ -1,0 +1,13 @@
+{
+  "name": "verifly",
+  "version": "1.0.0",
+  "description": "Official Node.js SDK for the Verifly email verification API",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": { "test": "node test.js" },
+  "keywords": ["email", "verification", "validation", "api", "verifly", "smtp"],
+  "author": "Verifly",
+  "license": "MIT",
+  "homepage": "https://verifly.email",
+  "repository": { "type": "git", "url": "https://github.com/james-sib/verifly-node" }
+}
